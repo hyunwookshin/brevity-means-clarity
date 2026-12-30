@@ -1,6 +1,20 @@
-Brevity Means Clarity? Choosing the Right Words for AI Agents on Unreliable Telephone Lines
+Words do Matter. Choosing the Right Words for AI Agents on Unreliable Telephone Lines
 
 Hyunwook Shin
 Draft abstract, December 30, 2026
 
-As AI development matures in voice-to-voice mode, there is growing interest in agent-to-agent telephone calls. On such calls, the speaker agent cannot immediately tell which words have been transmitted successfully or whether the AI receiver has understood them. This work examines an algorithm that selects plain-language wording for an unreliable telephone channel, without cooperation from the receiver. For each request, different versions with the same semantic meaning are synthesized, each targeting a specific mean and standard deviation of word length (in phonemes), while controlling for word count and word frequency. They are passed through a simulated channel with packet loss, and transcribed by an automatic speech recognizer. The phrasing with the lowest expected completion time, t/(1 − F), is selected, where t is the duration of one attempt, including confirmation, and F is the probability that a required detail is misrecognized. Existing rephrasing methods have focused on human listeners in noise. Here the listener is a machine and the impairment is packet loss. The hypothesis is that an intermediate mean and standard deviation of word length minimize expected completion time, and that both shift as packet loss increases. Selected phrasings are evaluated on a second recognizer.
+Abstract
+
+As AI development matures in the voice-to-voice modality, there is growing industry interest in agent-to-agent
+telephone calls. On such calls, the speaker agent cannot immediately tell which words have been transmitted
+successfully or whether the AI receiver has understood them. This work examines an algorithm that selects
+plain-language wording for an unreliable telephone channel, without cooperation from the receiver. For each
+request, the speaker agent proposes different versions with the same semantic meaning. From
+word-frequency tables, the algorithm keeps the most common versions and selects the one with the longest
+words (in phonemes). To test it, versions varying in commonness or word length, with the other held fixed, are
+synthesized, passed through a simulated channel with packet loss, transcribed by two speech recognizers, and
+compared by expected completion time, t/(1 − F), where t is the duration of one attempt, including
+confirmation, and F is the probability that a required detail is misrecognized. Existing rephrasing methods have
+focused on human listeners in noise. Here the listener is a machine and the impairment is packet loss.
+Preliminary results suggest that common wording lowers expected completion time, and that among equally
+common wordings, longer words become worth the extra time as packet loss increases.
