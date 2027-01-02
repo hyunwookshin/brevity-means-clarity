@@ -1,20 +1,20 @@
-Words do Matter. Choosing the Right Words for AI Agents on Unreliable Telephone Lines
+Words Do Matter: Choosing Common Wording for AI Agents on Unreliable Telephone Lines
 
 Hyunwook Shin
-Draft abstract, December 30, 2026
+Draft 5.3: proposed abstract with findings, January 2, 2027
 
-Abstract
+Abstract (proposed)
 
-As AI development matures in the voice-to-voice modality, there is growing industry interest in agent-to-agent
-telephone calls. On such calls, the speaker agent cannot immediately tell which words have been transmitted
-successfully or whether the AI receiver has understood them. This work examines an algorithm that selects
-plain-language wording for an unreliable telephone channel, without cooperation from the receiver. For each
-request, the speaker agent proposes different versions with the same semantic meaning. From
-word-frequency tables, the algorithm keeps the most common versions and selects the one with the longest
-words (in phonemes). To test it, versions varying in commonness or word length, with the other held fixed, are
-synthesized, passed through a simulated channel with packet loss, transcribed by two speech recognizers, and
-compared by expected completion time, t/(1 − F), where t is the duration of one attempt, including
-confirmation, and F is the probability that a required detail is misrecognized. Existing rephrasing methods have
-focused on human listeners in noise. Here the listener is a machine and the impairment is packet loss.
-Preliminary results suggest that common wording lowers expected completion time, and that among equally
-common wordings, longer words become worth the extra time as packet loss increases.
+As AI development matures in voice-to-voice mode, there is growing interest in agent-to-agent
+telephone calls. On such calls, the speaker agent cannot immediately tell which words have been
+transmitted successfully or whether the AI receiver has understood them. This work tests whether
+common wording gets through more reliably, and what that is worth in time. In 202 customer-service
+and booking sentences from public datasets, one word was swapped for a synonym, with word length
+and sentence naturalness closely matched. Both were synthesized, passed through a simulated channel
+with packet loss, and transcribed by two speech recognizers. At 20% packet loss, words about eleven
+times more common were missed less often, by 19 and 10 percentage points on the two recognizers,
+confirming a pilot on 96 other pairs. This lowered expected completion time, t/(1 − F), by 25% and
+12%, where t is the duration of one attempt, including confirmation, and F is the probability that
+the word is misrecognized. The advantage grew with packet loss. Across 998 words, misses fell with
+the logarithm of word frequency, as reported for human listeners in noise (Howes, 1957). Without
+such a measure, agents’ wording could drift toward rarer words at an unseen cost.
